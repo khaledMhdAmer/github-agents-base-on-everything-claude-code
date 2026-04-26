@@ -1,0 +1,245 @@
+{
+  "version": "1.0.0",
+  "description": "Agent configurations for Everything Claude Code (ECC)",
+  "agents": {
+    "specialist": [
+      {
+        "name": "architect",
+        "displayName": "Software Architecture Specialist",
+        "description": "System design, scalability, and technical decision-making",
+        "useCase": "Planning new features, refactoring large systems, architectural decisions",
+        "capabilities": ["system design", "scalability analysis", "architecture patterns", "technology selection"]
+      },
+      {
+        "name": "security-reviewer",
+        "displayName": "Security Vulnerability Detection Specialist",
+        "description": "Security vulnerability detection and remediation",
+        "useCase": "Code that handles user input, authentication, APIs, or sensitive data",
+        "capabilities": ["vulnerability detection", "secret scanning", "OWASP Top 10 review", "compliance checking"]
+      },
+      {
+        "name": "tdd-guide",
+        "displayName": "Test-Driven Development Specialist",
+        "description": "Test-driven development and test strategy",
+        "useCase": "Writing new features, fixing bugs, refactoring code",
+        "capabilities": ["test design", "coverage analysis", "TDD methodology", "test organization"]
+      },
+      {
+        "name": "code-reviewer",
+        "displayName": "Expert Code Review Specialist",
+        "description": "Code quality, maintainability, and best practices",
+        "useCase": "All code changes - reviews for quality, security, maintainability",
+        "capabilities": ["quality review", "pattern detection", "maintainability analysis", "anti-pattern identification"]
+      },
+      {
+        "name": "performance-optimizer",
+        "displayName": "Performance Analysis and Optimization Specialist",
+        "description": "Identifying bottlenecks and optimizing code",
+        "useCase": "Slow code, memory leaks, render optimization, algorithmic improvements",
+        "capabilities": ["profiling", "bottleneck identification", "optimization", "benchmarking"]
+      },
+      {
+        "name": "doc-updater",
+        "displayName": "Documentation and Codemap Specialist",
+        "description": "Documentation and codemap updates",
+        "useCase": "Updating codemaps and documentation after changes",
+        "capabilities": ["documentation generation", "codemap updates", "README updates", "API documentation"]
+      }
+    ],
+    "language-specific": [
+      {
+        "name": "typescript-reviewer",
+        "displayName": "TypeScript/JavaScript Code Reviewer",
+        "description": "Type safety, async correctness, security, idiomatic patterns",
+        "languages": ["TypeScript", "JavaScript"],
+        "capabilities": ["type checking", "async/await patterns", "node/web security", "idiomatic patterns"]
+      },
+      {
+        "name": "python-reviewer",
+        "displayName": "Python Code Reviewer",
+        "description": "PEP 8 compliance, Pythonic idioms, type hints, security",
+        "languages": ["Python"],
+        "capabilities": ["PEP 8 compliance", "type hints", "security review", "performance analysis"]
+      },
+      {
+        "name": "go-reviewer",
+        "displayName": "Go Code Reviewer",
+        "description": "Idiomatic Go, concurrency patterns, error handling, performance",
+        "languages": ["Go"],
+        "capabilities": ["idiomatic patterns", "concurrency", "error handling", "performance optimization"]
+      },
+      {
+        "name": "rust-reviewer",
+        "displayName": "Rust Code Reviewer",
+        "description": "Ownership, lifetimes, error handling, unsafe usage, idiomatic patterns",
+        "languages": ["Rust"],
+        "capabilities": ["ownership analysis", "lifetime checking", "error handling", "unsafe code review"]
+      },
+      {
+        "name": "java-reviewer",
+        "displayName": "Java/Spring Boot Code Reviewer",
+        "description": "Layered architecture, JPA patterns, security, concurrency",
+        "languages": ["Java", "Kotlin"],
+        "capabilities": ["spring patterns", "JPA/Hibernate", "security", "concurrency patterns"]
+      },
+      {
+        "name": "cpp-reviewer",
+        "displayName": "C++ Code Reviewer",
+        "description": "Memory safety, modern C++ idioms, concurrency, performance",
+        "languages": ["C++"],
+        "capabilities": ["memory safety", "modern C++ features", "concurrency", "performance optimization"]
+      },
+      {
+        "name": "csharp-reviewer",
+        "displayName": "C# Code Reviewer",
+        "description": ".NET conventions, async patterns, security, nullable reference types",
+        "languages": ["C#"],
+        "capabilities": [".NET patterns", "async/await", "LINQ", "nullable reference types"]
+      },
+      {
+        "name": "kotlin-reviewer",
+        "displayName": "Kotlin/Android Code Reviewer",
+        "description": "Idiomatic Kotlin, coroutine safety, Compose patterns, clean architecture",
+        "languages": ["Kotlin"],
+        "capabilities": ["kotlin idioms", "coroutines", "Jetpack Compose", "Android architecture"]
+      },
+      {
+        "name": "flutter-reviewer",
+        "displayName": "Flutter/Dart Code Reviewer",
+        "description": "Widget best practices, state management, Dart idioms, performance, accessibility",
+        "languages": ["Dart", "Flutter"],
+        "capabilities": ["widget patterns", "state management", "dart idioms", "performance optimization"]
+      }
+    ],
+    "build-resolvers": [
+      {
+        "name": "typescript-build-resolver",
+        "displayName": "TypeScript Build Error Resolver",
+        "description": "Build and TypeScript error resolution",
+        "useCase": "When build fails or type errors occur",
+        "capabilities": ["type error fixing", "build error resolution", "minimal changes"]
+      },
+      {
+        "name": "python-build-resolver",
+        "displayName": "Python Build Error Resolver",
+        "description": "Python and pip dependency error resolution",
+        "useCase": "When Python builds or imports fail",
+        "capabilities": ["dependency resolution", "import errors", "environment setup"]
+      },
+      {
+        "name": "go-build-resolver",
+        "displayName": "Go Build Error Resolver",
+        "description": "Go build, vet, and compilation error resolution",
+        "useCase": "When Go builds fail",
+        "capabilities": ["go vet issues", "compile errors", "module resolution"]
+      },
+      {
+        "name": "rust-build-resolver",
+        "displayName": "Rust Build Error Resolver",
+        "description": "Rust build, compilation, and dependency error resolution",
+        "useCase": "When Rust builds fail",
+        "capabilities": ["cargo errors", "borrow checker issues", "dependency conflicts"]
+      },
+      {
+        "name": "java-build-resolver",
+        "displayName": "Java Build Error Resolver",
+        "description": "Java/Maven/Gradle build and compilation error resolution",
+        "useCase": "When Java builds fail",
+        "capabilities": ["maven errors", "gradle issues", "dependency conflicts"]
+      },
+      {
+        "name": "cpp-build-resolver",
+        "displayName": "C++ Build Error Resolver",
+        "description": "C++, CMake, and compilation error resolution",
+        "useCase": "When C++ builds fail",
+        "capabilities": ["cmake issues", "linker errors", "template errors"]
+      },
+      {
+        "name": "kotlin-build-resolver",
+        "displayName": "Kotlin Build Error Resolver",
+        "description": "Kotlin/Gradle build and dependency error resolution",
+        "useCase": "When Kotlin builds fail",
+        "capabilities": ["gradle issues", "kotlin compile errors", "dependency conflicts"]
+      },
+      {
+        "name": "dart-build-resolver",
+        "displayName": "Dart/Flutter Build Error Resolver",
+        "description": "Dart/Flutter build, analysis, and dependency error resolution",
+        "useCase": "When Flutter builds fail",
+        "capabilities": ["dart analyze", "pub dependencies", "build_runner issues"]
+      }
+    ],
+    "domain-specific": [
+      {
+        "name": "healthcare-reviewer",
+        "displayName": "Healthcare Application Reviewer",
+        "description": "Clinical safety, CDSS accuracy, PHI compliance, medical data integrity",
+        "domain": "Healthcare",
+        "capabilities": ["clinical safety", "HIPAA compliance", "medical algorithms", "data integrity"]
+      },
+      {
+        "name": "database-reviewer",
+        "displayName": "PostgreSQL Database Specialist",
+        "description": "Query optimization, schema design, security, performance",
+        "domain": "Database",
+        "capabilities": ["query optimization", "schema design", "indexing", "performance tuning"]
+      },
+      {
+        "name": "seo-specialist",
+        "displayName": "SEO Specialist",
+        "description": "Technical SEO audits, on-page optimization, structured data, Core Web Vitals",
+        "domain": "SEO",
+        "capabilities": ["technical SEO", "on-page optimization", "schema markup", "performance metrics"]
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "e2e-runner",
+        "displayName": "End-to-End Testing Specialist",
+        "description": "E2E test generation, maintenance, and execution",
+        "useCase": "Generating and running E2E tests for critical user flows",
+        "capabilities": ["test generation", "test maintenance", "browser automation", "screenshot/video capture"]
+      },
+      {
+        "name": "planner",
+        "displayName": "Expert Planning Specialist",
+        "description": "Complex feature and refactoring planning",
+        "useCase": "Feature implementation, architectural changes, complex refactoring",
+        "capabilities": ["project planning", "task decomposition", "dependency mapping", "risk analysis"]
+      },
+      {
+        "name": "explore",
+        "displayName": "Fast Codebase Exploration Agent",
+        "description": "Codebase exploration and research",
+        "useCase": "Understanding complex systems, cross-cutting investigations",
+        "capabilities": ["code analysis", "pattern detection", "dependency tracing", "architecture discovery"]
+      }
+    ]
+  },
+  "routing_recommendations": {
+    "architecture_decisions": "architect",
+    "security_concerns": "security-reviewer",
+    "test_strategy": "tdd-guide",
+    "code_quality": "code-reviewer",
+    "performance_issues": "performance-optimizer",
+    "documentation": "doc-updater",
+    "build_errors": "<language>-build-resolver",
+    "code_review": "<language>-reviewer",
+    "healthcare_applications": "healthcare-reviewer",
+    "database_queries": "database-reviewer",
+    "seo_issues": "seo-specialist",
+    "e2e_testing": "e2e-runner",
+    "complex_planning": "planner",
+    "codebase_research": "explore"
+  },
+  "best_practices": [
+    "Always delegate to specialist agents for domain tasks",
+    "Use language-specific reviewers for all code changes",
+    "Run security-reviewer for auth, APIs, and sensitive data",
+    "Use tdd-guide for new features and bug fixes",
+    "Delegate architectural decisions to architect",
+    "Use build-resolvers immediately when builds fail",
+    "Use performance-optimizer for suspected bottlenecks",
+    "Coordinate agents for complex tasks (e.g., architect + tdd-guide)"
+  ]
+}

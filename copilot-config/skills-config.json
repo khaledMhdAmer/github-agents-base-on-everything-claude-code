@@ -1,0 +1,334 @@
+{
+  "version": "1.0.0",
+  "description": "Skills catalog for Everything Claude Code (ECC) - 100+ specialized skills",
+  "categories": {
+    "languages": {
+      "description": "Language-specific patterns and best practices",
+      "skills": [
+        {
+          "name": "python-patterns",
+          "description": "Python coding patterns, PEP 8 compliance, type hints"
+        },
+        {
+          "name": "python-testing",
+          "description": "Python testing patterns with pytest, unittest, mocking"
+        },
+        {
+          "name": "golang-patterns",
+          "description": "Go idiomatic patterns, concurrency, interfaces"
+        },
+        {
+          "name": "golang-testing",
+          "description": "Go testing with table-driven tests, benchmarks"
+        },
+        {
+          "name": "rust-patterns",
+          "description": "Rust ownership, lifetimes, traits, error handling"
+        },
+        {
+          "name": "rust-testing",
+          "description": "Rust testing patterns, property-based testing"
+        },
+        {
+          "name": "java-coding-standards",
+          "description": "Java coding standards based on best practices"
+        },
+        {
+          "name": "kotlin-patterns",
+          "description": "Kotlin idiomatic patterns, coroutines, extension functions"
+        },
+        {
+          "name": "kotlin-testing",
+          "description": "Kotlin testing with JUnit, Mockk, Kotest"
+        },
+        {
+          "name": "cpp-coding-standards",
+          "description": "C++ coding standards based on C++ Core Guidelines"
+        },
+        {
+          "name": "cpp-testing",
+          "description": "C++ testing with GoogleTest, CTest, sanitizers"
+        },
+        {
+          "name": "csharp-testing",
+          "description": "C# and .NET testing with xUnit, FluentAssertions"
+        },
+        {
+          "name": "swift-concurrency",
+          "description": "Swift async/await, actors, structured concurrency"
+        },
+        {
+          "name": "dart-flutter-patterns",
+          "description": "Dart/Flutter patterns for mobile development"
+        },
+        {
+          "name": "perl-patterns",
+          "description": "Perl coding patterns and best practices"
+        },
+        {
+          "name": "perl-testing",
+          "description": "Perl testing with Test::More, Test::Unit"
+        }
+      ]
+    },
+    "frameworks": {
+      "description": "Framework-specific patterns and architectures",
+      "skills": [
+        {
+          "name": "frontend-patterns",
+          "description": "Frontend architecture, component design, state management"
+        },
+        {
+          "name": "backend-patterns",
+          "description": "Backend architecture, API design, database patterns"
+        },
+        {
+          "name": "django-patterns",
+          "description": "Django ORM, views, forms, middleware patterns"
+        },
+        {
+          "name": "django-security",
+          "description": "Django security best practices, CSRF, SQL injection prevention"
+        },
+        {
+          "name": "django-tdd",
+          "description": "Test-driven development with Django"
+        },
+        {
+          "name": "springboot-patterns",
+          "description": "Spring Boot architecture, beans, dependency injection"
+        },
+        {
+          "name": "springboot-security",
+          "description": "Spring Security, authentication, authorization"
+        },
+        {
+          "name": "springboot-tdd",
+          "description": "Test-driven development with Spring Boot"
+        },
+        {
+          "name": "nestjs-patterns",
+          "description": "NestJS decorators, modules, services, controllers"
+        },
+        {
+          "name": "laravel-patterns",
+          "description": "Laravel ORM, models, migrations, service containers"
+        },
+        {
+          "name": "laravel-security",
+          "description": "Laravel security, authentication, authorization"
+        },
+        {
+          "name": "laravel-tdd",
+          "description": "Test-driven development with Laravel"
+        },
+        {
+          "name": "kotlin-ktor-patterns",
+          "description": "Ktor web framework patterns and best practices"
+        },
+        {
+          "name": "compose-multiplatform-patterns",
+          "description": "Jetpack Compose and Compose Multiplatform patterns"
+        }
+      ]
+    },
+    "databases": {
+      "description": "Database patterns and optimization",
+      "skills": [
+        {
+          "name": "postgres-patterns",
+          "description": "PostgreSQL queries, schema design, indexing"
+        },
+        {
+          "name": "clickhouse-io",
+          "description": "ClickHouse analytics, query optimization"
+        },
+        {
+          "name": "database-migrations",
+          "description": "Database migration strategies and tools"
+        },
+        {
+          "name": "jpa-patterns",
+          "description": "JPA/Hibernate patterns and optimization"
+        }
+      ]
+    },
+    "mobile": {
+      "description": "Mobile and cross-platform development",
+      "skills": [
+        {
+          "name": "android-clean-architecture",
+          "description": "Android/Kotlin Multiplatform clean architecture"
+        },
+        {
+          "name": "swiftui-patterns",
+          "description": "SwiftUI patterns for iOS development"
+        },
+        {
+          "name": "swift-actor-persistence",
+          "description": "Swift actor model and persistence patterns"
+        },
+        {
+          "name": "swift-protocol-di-testing",
+          "description": "Swift protocol-based dependency injection and testing"
+        },
+        {
+          "name": "flutter-dart-code-review",
+          "description": "Flutter/Dart code review patterns"
+        }
+      ]
+    },
+    "security": {
+      "description": "Security, compliance, and vulnerability management",
+      "skills": [
+        {
+          "name": "security-scan",
+          "description": "Automated security scanning and vulnerability detection"
+        },
+        {
+          "name": "security-bounty-hunter",
+          "description": "Bug bounty hunting and vulnerability research"
+        },
+        {
+          "name": "hipaa-compliance",
+          "description": "HIPAA compliance for healthcare applications"
+        },
+        {
+          "name": "healthcare-phi-compliance",
+          "description": "PHI data handling and privacy compliance"
+        },
+        {
+          "name": "defi-amm-security",
+          "description": "DeFi/AMM smart contract security"
+        },
+        {
+          "name": "llm-trading-agent-security",
+          "description": "Trading agent security and risk management"
+        }
+      ]
+    },
+    "deployment": {
+      "description": "DevOps, CI/CD, and infrastructure",
+      "skills": [
+        {
+          "name": "docker-patterns",
+          "description": "Docker containerization patterns and best practices"
+        },
+        {
+          "name": "deployment-patterns",
+          "description": "Deployment strategies, blue-green, canary, rolling"
+        },
+        {
+          "name": "github-ops",
+          "description": "GitHub Actions, workflows, automation"
+        }
+      ]
+    },
+    "testing": {
+      "description": "Testing strategies and tools",
+      "skills": [
+        {
+          "name": "tdd-workflow",
+          "description": "Test-driven development workflow and methodology"
+        },
+        {
+          "name": "e2e-testing",
+          "description": "End-to-end testing strategies and tools"
+        },
+        {
+          "name": "ai-regression-testing",
+          "description": "Regression testing for AI-assisted development"
+        },
+        {
+          "name": "browser-qa",
+          "description": "Browser-based QA and visual testing"
+        }
+      ]
+    },
+    "performance": {
+      "description": "Performance optimization and benchmarking",
+      "skills": [
+        {
+          "name": "benchmark",
+          "description": "Performance benchmarking and regression detection"
+        },
+        {
+          "name": "canary-watch",
+          "description": "Canary deployment monitoring and regression detection"
+        }
+      ]
+    },
+    "architecture": {
+      "description": "Software architecture and design patterns",
+      "skills": [
+        {
+          "name": "hexagonal-architecture",
+          "description": "Hexagonal architecture (ports and adapters)"
+        },
+        {
+          "name": "clean-architecture",
+          "description": "Clean architecture principles and patterns"
+        }
+      ]
+    },
+    "domains": {
+      "description": "Domain-specific expertise",
+      "skills": [
+        {
+          "name": "healthcare-emr-patterns",
+          "description": "Electronic Medical Record (EMR) system patterns"
+        },
+        {
+          "name": "healthcare-cdss-patterns",
+          "description": "Clinical Decision Support Systems patterns"
+        },
+        {
+          "name": "finance-billing-ops",
+          "description": "Financial billing operations and invoicing"
+        },
+        {
+          "name": "customer-billing-ops",
+          "description": "Customer billing operations and subscription management"
+        },
+        {
+          "name": "inventory-demand-planning",
+          "description": "Inventory management and demand forecasting"
+        },
+        {
+          "name": "logistics-exception-management",
+          "description": "Logistics exception handling and tracking"
+        },
+        {
+          "name": "returns-reverse-logistics",
+          "description": "Returns management and reverse logistics"
+        }
+      ]
+    },
+    "ai-ml": {
+      "description": "AI and machine learning",
+      "skills": [
+        {
+          "name": "pytorch-patterns",
+          "description": "PyTorch neural network patterns and best practices"
+        },
+        {
+          "name": "claude-api",
+          "description": "Claude API integration and best practices"
+        }
+      ]
+    }
+  },
+  "total_skills": 100,
+  "recommended_for_new_projects": [
+    "python-patterns",
+    "frontend-patterns",
+    "backend-patterns",
+    "postgres-patterns",
+    "tdd-workflow",
+    "security-scan",
+    "docker-patterns",
+    "github-ops"
+  ],
+  "installation_note": "Skills can be installed individually or grouped by category. Use the setup.sh script to configure available skills.",
+  "documentation": "See docs/SKILLS.md for the complete catalog with detailed descriptions and usage examples."
+}
